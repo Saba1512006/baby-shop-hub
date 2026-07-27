@@ -1,16 +1,16 @@
-# baby_shop_hub
+# Baby Shop Hub
 
-A new Flutter project.
+A Flutter e-commerce app for baby products, backed by Firebase.
 
-## Getting Started
+## Tech stack
 
-This project is a starting point for a Flutter application.
+Flutter · Dart · Firebase (Auth, Firestore, Storage)
 
-A few resources to get you started if this is your first Flutter project:
+## Local setup
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Install Flutter and run `flutter pub get`.
+2. This project already includes its own Firebase config (`android/app/google-services.json`, `lib/firebase_options.dart`) pointed at the `babyshophub-4c97b` Firebase project.
+3. Run:
+   ```bash
+   flutter run
+   ```
