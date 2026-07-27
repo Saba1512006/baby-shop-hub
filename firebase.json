@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "babyshophub-4c97b",
+          "appId": "1:531932289825:android:ed6254f5dc2cf33c583c60",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "babyshophub-4c97b",
+          "configurations": {
+            "android": "1:531932289825:android:ed6254f5dc2cf33c583c60",
+            "ios": "1:531932289825:ios:44084977de560308583c60",
+            "web": "1:531932289825:web:2e49f5780b9a3ce1583c60"
+          }
+        }
+      }
+    }
+  },
+ "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
