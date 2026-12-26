@@ -2,7 +2,9 @@
 
 A shopping app for baby products, built with Flutter and Firebase. Final course project.
 
-<img src="docs/images/home.jpg" alt="Home screen of Baby Shop Hub" width="260">
+| Home | Products | Category | Explore |
+|---|---|---|---|
+| <img src="docs/images/home.jpg" alt="Home screen" width="200"> | <img src="docs/images/products.jpg" alt="Featured products" width="200"> | <img src="docs/images/category.jpg" alt="Products of one category" width="200"> | <img src="docs/images/explore.jpg" alt="Explore screen with collections" width="200"> |
 
 ## Features
 
@@ -15,7 +17,10 @@ A shopping app for baby products, built with Flutter and Firebase. Final course 
 
 ## Tech stack
 
-Flutter, Dart and Firebase (Auth, Firestore)
+- Flutter and Dart
+- Firebase Authentication and Cloud Firestore
+- Provider for state
+- fl_chart for charts, Lottie for animation
 
 ## Folders
 
@@ -26,13 +31,8 @@ Flutter, Dart and Firebase (Auth, Firestore)
 | `lib/providers` | State of sign-in, cart and wishlist |
 | `lib/services` | Sign-in and reviews on Firebase |
 
-## Run it
+## Getting started
 
 1. Install [Flutter](https://docs.flutter.dev/get-started/install) and run `flutter pub get`.
 2. Connect a Firebase project of your own with `flutterfire configure`.
 3. Run `flutter run`.
-
-## More
-
-The project with pictures: [sabasolves.com/projects/baby-shop-hub](https://sabasolves.com/projects/baby-shop-hub/)  
-Other work and contact: [sabasolves.com](https://sabasolves.com)
